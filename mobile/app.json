@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Dze Address",
+    "slug": "dze-address",
+    "scheme": "dzeaddress",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#070a0d",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dzeaddress.mobile"
+    },
+    "android": {
+      "package": "com.dzeaddress.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#070a0d",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}

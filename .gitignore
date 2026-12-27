@@ -1,0 +1,24 @@
+# Dependencies & build output
+node_modules
+dist
+dist-ssr
+.vite
+.expo
+.vercel
+npm-debug.log*
+
+# Local environment
+*.local
+.DS_Store
+android/local.properties
+
+# Build artifacts Android (APK final ada di folder releases/)
+**/android/.gradle
+**/android/build
+**/android/app/build
+**/android/.cxx
+
+# Rahasia tanda tangan aplikasi — JANGAN pernah di-commit
+mobile/credentials
+*.keystore
+*.jks
